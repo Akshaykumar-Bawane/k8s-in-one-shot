@@ -1,0 +1,28 @@
+# OS / editor
+.DS_Store
+*.swp
+*.log
+
+# Kubernetes
+*.kubeconfig
+kubeconfig
+.kube/
+
+# Helm
+**/charts/
+**/Chart.lock
+.cache/helm/
+.helm/
+
+# Terraform (if any later)
+.terraform/
+*.tfstate
+*.tfstate.backup
+
+# Node / Python
+node_modules/
+__pycache__/
+
+# Secrets (VERY IMPORTANT)
+*secret*
+*.env

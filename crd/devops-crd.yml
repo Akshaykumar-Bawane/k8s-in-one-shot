@@ -1,0 +1,45 @@
+apiVersion: apiextensions.k8s.io/v1
+kind: CustomResourceDefinition
+metadata:
+  name: devopsbatches.cloudmania1967.com
+spec:
+  group: cloudmania1967.com
+  names:
+    plural: devopsbatches
+    singular: devopsbatch
+    kind: DevOpsBatch
+    shortNames: 
+      - db
+      - cloud
+      - batch
+  scope: Namespaced      
+  versions:
+    - name: v1
+      served: true
+      storage: true
+      schema:
+        openAPIV3Schema:
+          type: object
+          properties:
+            spec:
+              type: object
+              properties:
+                name:
+                  type: string
+                  description: "Name of DevOps Batch"
+                duration:
+                  type: string
+                  description: "Duration of DevOps Batch"
+                mode:
+                  type: string
+                  description: "Mode of DevOps Batch"
+                platform:
+                  type: string
+                  description: "Platform of Devps Batch"
+
+
+
+
+
+
+

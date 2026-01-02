@@ -1,0 +1,10 @@
+kind: DevOpsBatch
+apiVersion: cloudmania1967.com/v1
+metadata:
+  name: cloud-batch-01
+spec: 
+  name: DevOps Zero to Hero
+  duration: "4 months"
+  platform: MS Teams  
+  mode: Live
+ 

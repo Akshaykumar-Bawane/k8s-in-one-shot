@@ -1,0 +1,10 @@
+kind: DevOpsBatch
+apiVersion: cloudmania1967.com/v1
+metadata:
+  name: cloud-batch-100
+spec: 
+  name: DevOps Zero to Hero 2025
+  duration: "2 months"
+  platform: Google Meet
+  mode: Online
+ 
